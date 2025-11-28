@@ -1,7 +1,7 @@
-# 🚨 Malicious Network Traffic Detection
+# Malicious Network Traffic Detection
 *A Machine Learning System for Network Intrusion Detection (NIDS)*
 
-## 📌 Overview
+## Overview
 This project implements a complete **Machine Learning–based Network Intrusion Detection System (NIDS)** capable of identifying malicious network traffic using both:
 
 - **Supervised learning models** (Random Forest, XGBoost, LightGBM, Deep Neural Network)
@@ -14,7 +14,7 @@ The project is implemented in a Jupyter Notebook:
 
 ---
 
-## 🧠 Features
+## Features
 - End-to-end machine learning pipeline  
 - Binary & multiclass attack classification  
 - Exploratory Data Analysis (EDA)  
@@ -27,7 +27,7 @@ The project is implemented in a Jupyter Notebook:
 
 ---
 
-## 🏗️ Methodology Pipeline
+## Methodology Pipeline
 
 1. **Data Loading**
 2. **Cleaning & Preprocessing**
@@ -41,7 +41,7 @@ The project is implemented in a Jupyter Notebook:
 
 ---
 
-## 📊 Dataset
+## Dataset
 The dataset used in this project is based on the **CIC-IDS2017** dataset, which contains realistic network traffic records and multiple attack types.
 
 It includes:
@@ -52,7 +52,7 @@ It includes:
 
 ---
 
-## 🧹 Preprocessing Steps
+## Preprocessing Steps
 - Remove duplicate entries  
 - Clean invalid or infinite values  
 - Normalize numerical features  
@@ -62,7 +62,7 @@ It includes:
 
 ---
 
-## 🤖 Machine Learning Models
+## Machine Learning Models
 
 ### **Supervised Models**
 - Random Forest  
@@ -76,7 +76,7 @@ It includes:
 
 ---
 
-## 🔗 Fusion Approaches
+## Fusion Approaches
 To increase detection accuracy, predictions from supervised and unsupervised models are fused using:
 
 - **OR Fusion:** Detect if ANY model flags malicious  
@@ -85,7 +85,7 @@ To increase detection accuracy, predictions from supervised and unsupervised mod
 
 ---
 
-## 📑 Results & Evaluation
+## Results & Evaluation
 The notebook computes:
 
 - Accuracy, Precision, Recall, F1-score  
